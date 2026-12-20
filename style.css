@@ -1,0 +1,13 @@
+.book-list
+{
+    display:flex;
+    margin:20px;
+}
+.book
+{
+    border:2px solid black;
+    padding:4px;
+    display:flex;
+    flex-direction: column;
+    gap:10px;
+}
